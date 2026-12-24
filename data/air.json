@@ -1,36 +1,36 @@
 {
-  "dataTime": "2026-12-24 08:00",
-  "fetchedAt": "2026-12-23T23:18:48.619Z",
+  "dataTime": "2026-12-24 12:00",
+  "fetchedAt": "2026-12-24T03:31:26.103Z",
   "stationCount": 674,
   "source": "한국환경공단 에어코리아 대기오염정보 (공공데이터포털)",
   "regions": {
     "서울": {
-      "pm10": 74,
-      "pm25": 60.5,
+      "pm10": 85.4,
+      "pm25": 66.4,
       "stations": 40,
-      "pm10Stations": 39,
-      "pm25Stations": 39
+      "pm10Stations": 37,
+      "pm25Stations": 37
     },
     "부산": {
-      "pm10": 40.3,
-      "pm25": 25.6,
+      "pm10": 40.8,
+      "pm25": 24.1,
       "stations": 36,
-      "pm10Stations": 35,
-      "pm25Stations": 35
+      "pm10Stations": 34,
+      "pm25Stations": 34
     },
     "대구": {
-      "pm10": 48.7,
-      "pm25": 36,
+      "pm10": 55.2,
+      "pm25": 34.9,
       "stations": 26,
-      "pm10Stations": 26,
-      "pm25Stations": 26
+      "pm10Stations": 22,
+      "pm25Stations": 22
     },
     "인천": {
-      "pm10": 83.9,
-      "pm25": 63.9,
+      "pm10": 90.1,
+      "pm25": 65.7,
       "stations": 43,
-      "pm10Stations": 42,
-      "pm25Stations": 42
+      "pm10Stations": 38,
+      "pm25Stations": 40
     },
     "광주": {
       "pm10": null,
@@ -40,60 +40,60 @@
       "pm25Stations": 0
     },
     "대전": {
-      "pm10": 42.6,
-      "pm25": 31.5,
+      "pm10": 59.9,
+      "pm25": 42.5,
       "stations": 15,
       "pm10Stations": 15,
       "pm25Stations": 15
     },
     "울산": {
-      "pm10": 34.6,
-      "pm25": 23.3,
+      "pm10": 42.8,
+      "pm25": 22,
       "stations": 24,
       "pm10Stations": 23,
       "pm25Stations": 23
     },
     "세종": {
-      "pm10": 45.7,
-      "pm25": 32.7,
+      "pm10": 56.8,
+      "pm25": 38.4,
       "stations": 6,
-      "pm10Stations": 6,
-      "pm25Stations": 6
+      "pm10Stations": 5,
+      "pm25Stations": 5
     },
     "경기": {
-      "pm10": 64.5,
-      "pm25": 50,
+      "pm10": 84.3,
+      "pm25": 64.8,
       "stations": 127,
-      "pm10Stations": 115,
-      "pm25Stations": 116
+      "pm10Stations": 112,
+      "pm25Stations": 111
     },
     "강원": {
-      "pm10": 39.5,
-      "pm25": 27.7,
+      "pm10": 47.5,
+      "pm25": 31.8,
       "stations": 40,
-      "pm10Stations": 40,
-      "pm25Stations": 40
+      "pm10Stations": 39,
+      "pm25Stations": 39
     },
     "충북": {
-      "pm10": 45.2,
-      "pm25": 34.1,
+      "pm10": 60.8,
+      "pm25": 45.8,
       "stations": 34,
       "pm10Stations": 33,
-      "pm25Stations": 33
+      "pm25Stations": 32
     },
     "충남": {
-      "pm10": 56.7,
-      "pm25": 39.2,
+      "pm10": 72.4,
+      "pm25": 53.2,
       "stations": 54,
-      "pm10Stations": 49,
-      "pm25Stations": 52
+      "pm10Stations": 44,
+      "pm25Stations": 46
     },
     "전북": {
-      "pm10": 37.5,
-      "pm25": 27.2,
+      "pm10": 42.8,
+      "pm25": 30,
       "stations": 48,
       "pm10Stations": 46,
-      "pm25Stations": 46
+      "pm25Stations": 45
     },
     "전남": {
       "pm10": null,
@@ -103,25 +103,25 @@
       "pm25Stations": 0
     },
     "경북": {
-      "pm10": 38.9,
-      "pm25": 27.4,
+      "pm10": 41.9,
+      "pm25": 27.5,
       "stations": 53,
       "pm10Stations": 52,
       "pm25Stations": 51
     },
     "경남": {
-      "pm10": 39,
-      "pm25": 26,
+      "pm10": 39.6,
+      "pm25": 24.4,
       "stations": 50,
-      "pm10Stations": 50,
-      "pm25Stations": 50
+      "pm10Stations": 47,
+      "pm25Stations": 47
     },
     "제주": {
-      "pm10": 18.8,
-      "pm25": 12.8,
+      "pm10": 15.7,
+      "pm25": 8.3,
       "stations": 14,
-      "pm10Stations": 14,
-      "pm25Stations": 14
+      "pm10Stations": 13,
+      "pm25Stations": 13
     }
   }
 }
